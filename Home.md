@@ -1,0 +1,2 @@
+Welcome to the Article wiki!
+Article is a simple web application in PHP which is done at a very basic level like creating,updating and deleting an article .This application contains 3 actors-Admin,Guest and a normal user. 
